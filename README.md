@@ -15,26 +15,12 @@
 
 ## 🧑‍💻 About Me
 
-<img align="right" alt="Coding" width="360" src="https://camo.githubusercontent.com/01c83210f7feb975ea3b9a852808beb6689425add471f76f942c15875626af5d/68747470733a2f2f696d616765732e73717561726573706163652d63646e2e636f6d2f636f6e74656e742f76312f3537363966633430316236333162616231616464623261622f313534313538303631313632342d5445363451474b524a4738535741495553374e532f6b6531375a77644742546f6464493870446d34386b506f73776c7a6a53564d4d2d53784f703743563539425a772d7a505067646e346a557756634a45315a7657515578776b6d794578676c4e714770304976544a5a616d574c49327a76595748384b332d735f3479737a63703272795449304871544f6161556f68724938504936465879386339505774426c7141566c555335697a7064634958445a71445976707252715a32395077306f2f636f64696e672d667265616b2e676966" />
-
 - 🎓 **Research Master's student** working on a thesis in **Graph Neural Networks (GNNs)**
 - 🔬 Research interests: **Graph Learning, Multimodal AI, Deep Learning & Generative AI**
 - 🌱 Currently exploring **GNNs, multimodal models & LLM-powered applications**
 - 📊 Experienced in the full ML pipeline — data wrangling, modeling, evaluation & deployment
 - 🛠️ I build and deploy ML-powered apps with **Flask, Django, Docker & AWS**
 - 📫 Open to **research collaborations & internships**
-
-<br clear="right"/>
-
----
-
-## 🔬 Current Research
-
-> **Domain:** Graph Neural Networks (GNNs)
->
-> **Thesis:** *[Your thesis title]*
->
-> [One or two sentences on the problem you're tackling, your approach, and why it matters.]
 
 ---
 
@@ -74,8 +60,8 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=shalender24&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=shalender24&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+<img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
+<img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com/?user=shalender24&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
@@ -83,15 +69,7 @@
 
 ---
 
-## 🤝 Let's Connect
-
 <div align="center">
-
-<!-- Replace the # links below with your real profiles -->
-<a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
 
